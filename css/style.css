@@ -429,3 +429,7 @@ footer p{color:var(--muted);font-size:13px;letter-spacing:.06em}
 .hero-photo img{width:100%;height:auto}
 .hero-photo::before{left:8%;right:8%;top:10%;bottom:4%;border-radius:999px 999px 0 0}
 .hero-photo::after{left:14%;right:14%;top:16%;bottom:4%;border-radius:999px 999px 0 0}
+
+/* Мелкий текст: шрифт как в Instagram салона (без геометрической «круглости» Montserrat) */
+:root{--sans:"Open Sans","Segoe UI",Arial,sans-serif}
+body{font-weight:300;letter-spacing:.01em}
