@@ -433,3 +433,9 @@ footer p{color:var(--muted);font-size:13px;letter-spacing:.06em}
 /* Мелкий текст: шрифт как в Instagram салона (без геометрической «круглости» Montserrat) */
 :root{--sans:"Open Sans","Segoe UI",Arial,sans-serif}
 body{font-weight:300;letter-spacing:.01em}
+
+/* Логотип SLS Beauty Club (временный, текстом — до файла с крыльями) */
+.logo-dots{display:none}
+.logo-name{letter-spacing:.22em;padding-left:.22em;font-size:28px}
+.logo-sub{letter-spacing:.38em;margin-top:5px}
+.hero h1 .big{letter-spacing:.08em}
