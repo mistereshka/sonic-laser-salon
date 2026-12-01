@@ -439,3 +439,55 @@ body{font-weight:300;letter-spacing:.01em}
 .logo-name{letter-spacing:.22em;padding-left:.22em;font-size:28px}
 .logo-sub{letter-spacing:.38em;margin-top:5px}
 .hero h1 .big{letter-spacing:.08em}
+
+/* =========================================================
+   Фото салона SLS + логотип с крыльями
+   ========================================================= */
+.logo img{display:block;height:46px;width:auto}
+footer .logo img{height:58px;margin:0 auto}
+@media (max-width:520px){.logo img{height:38px}}
+
+/* Фото на первом экране: настоящее фото салона в арке */
+.hero-photo{max-width:440px}
+.hero-photo img{aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:999px 999px 0 0;filter:none;
+  -webkit-mask-image:linear-gradient(180deg,#000 80%,transparent);mask-image:linear-gradient(180deg,#000 80%,transparent)}
+.hero-photo::before{left:-14px;right:-14px;top:-14px;bottom:6%;border-radius:999px 999px 0 0}
+.hero-photo::after{display:none}
+
+/* Галерея: 8 вертикальных фото */
+.gallery{grid-template-columns:repeat(4,1fr);grid-auto-rows:auto}
+.gallery button{aspect-ratio:3/4}
+.gallery .g-tall,.gallery .g-wide{grid-row:auto;grid-column:auto}
+@media (max-width:860px){.gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:auto}}
+@media (max-width:860px){
+  .hero-photo{max-width:330px}
+  .hero-photo::before{left:-10px;right:-10px;top:-10px}
+}
+
+/* =========================================================
+   Массаж: «Коллекция авторских массажей» (по листовке SLS)
+   ========================================================= */
+.mc-pill{display:inline-block;margin-top:22px;padding:10px 26px;border:1px solid var(--line-strong);border-radius:40px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-light)}
+.mgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.mcard{display:flex;gap:26px;padding:30px 30px 28px;background:linear-gradient(160deg,#1a1712,#121110 70%);border:1px solid var(--line-strong);border-radius:12px;transition:border-color .3s,transform .3s}
+.mcard:hover{border-color:var(--gold);transform:translateY(-3px)}
+.mc-num{font-family:var(--serif);font-size:46px;line-height:1;min-width:58px}
+.mc-body{display:flex;flex-direction:column;flex:1}
+.mcard h3{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.2;color:var(--text);margin-bottom:10px}
+.mcard p{color:var(--muted);font-size:15px;margin-bottom:18px}
+.mc-meta{margin-top:auto;display:flex;align-items:center;gap:18px}
+.mc-time{display:inline-flex;align-items:center;gap:7px;padding:6px 14px;border:1px solid var(--line-strong);border-radius:30px;font-size:13px;color:var(--gold-light)}
+.mc-price{font-family:var(--serif);font-size:30px;line-height:1}
+.mc-extra{margin-top:12px;align-self:flex-start;padding:5px 14px;border:1px solid var(--line);border-radius:30px;font-size:12.5px;color:var(--muted)}
+.mbook{margin-top:40px;display:flex;align-items:center;justify-content:space-between;gap:30px;padding:34px 40px;border:1px solid var(--line-strong);border-radius:12px;background:linear-gradient(135deg,rgba(201,164,92,.1),transparent 60%)}
+.mbook h3{font-family:var(--serif);font-weight:400;font-size:30px;margin-bottom:8px}
+.mbook p{color:var(--muted);font-size:14.5px}
+.mtagline{text-align:center;margin-top:46px;font-size:13px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold)}
+@media (max-width:860px){
+  .mgrid{grid-template-columns:1fr}
+  .mcard{padding:24px 20px;gap:16px}
+  .mc-num{font-size:36px;min-width:44px}
+  .mcard h3{font-size:21px}
+  .mbook{flex-direction:column;align-items:flex-start;padding:26px 22px}
+  .mbook h3{font-size:24px}
+}
