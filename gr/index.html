@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=GFS+Didot&family=Belleza&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/style.css?v=19">
+<link rel="stylesheet" href="../css/style.css?v=21">
 </head>
 <body>
 
@@ -31,6 +31,12 @@
 
 <!-- ============ HERO ============ -->
 <section class="hero">
+  <div class="hero-video" aria-hidden="true">
+    <video autoplay muted loop playsinline preload="auto" poster="../img/hero-bg.jpg">
+      <source src="../img/hero-bg.webm" type="video/webm">
+      <source src="../img/hero-bg.mp4" type="video/mp4">
+    </video>
+  </div>
   <div class="wrap">
     <div class="hero-text">
       <h1>
@@ -135,52 +141,57 @@
     </div>
     <p class="equip-intro reveal">Στη δουλειά μας χρησιμοποιούμε τον πιο σύγχρονο εξοπλισμό της <strong>Sonic Medica Systems</strong>. Όλος ο εξοπλισμός είναι πιστοποιημένος και πληροί τα υψηλότερα πρότυπα ποιότητας. Φροντίζουμε αυστηρά τη συντήρησή του, γι' αυτό είναι πάντα ασφαλής και αποτελεσματικός.</p>
 
-    <div class="equip-list">
-      <article class="equip reveal">
-        <div class="equip-img"><img src="../img/eq-alift.png" alt="The A-Lift" loading="lazy"></div>
-        <div>
-          <div class="equip-num gold-text">01</div>
+    <div class="eq-grid">
+      <article class="eq reveal">
+        <div class="eq-media"><span class="eq-num">01</span><img src="../img/eq-alift.png" alt="The A-Lift" loading="lazy"></div>
+        <div class="eq-body">
           <h3>The A-Lift</h3>
-          <p>Φυσική αναγέννηση: η ηλεκτρική θεραπεία περιποίησης δέρματος χρησιμοποιεί μοναδικές κυματομορφές και την πιο σύγχρονη τεχνολογία νάνο/μικρορευμάτων, που θρέφει, ενυδατώνει και εξισορροπεί το δέρμα.</p>
-          <p>Το A-Lift® αναλύει τον τόνο του δέρματος 15 φορές το δευτερόλεπτο και ρυθμίζει το νάνο/μικρορεύμα ανάλογα με τον τόνο, την υφή και το πάχος του δέρματός σας. Ο οργανισμός αναγεννά φυσικά τα κύτταρα του δέρματος από τα υπάρχοντα.</p>
+          <p class="eq-tag">Θεραπεία μικρορευμάτων</p>
+          <ul class="eq-chips"><li>Νανο- και μικρορεύματα</li><li>Ανάλυση δέρματος 15 φορές το δευτερόλεπτο</li><li>Φυσική αναγέννηση</li></ul>
+          <details class="eq-more"><summary>Περισσότερα</summary>
+            <div class="eq-text"><p>Φυσική αναγέννηση: η ηλεκτρική θεραπεία περιποίησης δέρματος χρησιμοποιεί μοναδικές κυματομορφές και την πιο σύγχρονη τεχνολογία νάνο/μικρορευμάτων, που θρέφει, ενυδατώνει και εξισορροπεί το δέρμα.</p>
+            <p>Το A-Lift® αναλύει τον τόνο του δέρματος 15 φορές το δευτερόλεπτο και ρυθμίζει το νάνο/μικρορεύμα ανάλογα με τον τόνο, την υφή και το πάχος του δέρματός σας. Ο οργανισμός αναγεννά φυσικά τα κύτταρα του δέρματος από τα υπάρχοντα.</p></div>
+          </details>
         </div>
       </article>
-      <article class="equip reveal">
-        <div class="equip-img"><img src="../img/eq-delite.png" alt="Diamond Elite" loading="lazy"></div>
-        <div>
-          <div class="equip-num gold-text">02</div>
+      <article class="eq reveal">
+        <div class="eq-media"><span class="eq-num">02</span><img src="../img/eq-delite.png" alt="Diamond Elite" loading="lazy"></div>
+        <div class="eq-body">
           <h3>Diamond Elite</h3>
-          <p>Το σύστημα μικροδερμοαπόξεσης είναι μια ασφαλής, ελεγχόμενη θεραπεία που απολεπίζει εντατικά και αποκαθιστά το δέρμα.</p>
-          <p>Προσφέρει ένα μοναδικό πρόγραμμα θεραπείας που μετρά και προσαρμόζεται στον τύπο και την κατάσταση του δέρματός σας. Η κεφαλή με διαμάντι προσφέρει εξαιρετικά ήπια αλλά πολύ αποτελεσματική απολέπιση, απομακρύνοντας ακόμη και τις βαθύτερες στιβάδες νεκρών κυττάρων.</p>
-          <p>Το Diamond Elite® ενεργοποιεί γρήγορα τα κύτταρα για αναγέννηση, αποκατάσταση και βελτίωση του δέρματος.</p>
+          <p class="eq-tag">Μικροδερμοαπόξεση με διαμάντι</p>
+          <ul class="eq-chips"><li>Βαθιά απολέπιση</li><li>Προσαρμογή στον τύπο του δέρματος</li><li>Ανανέωση κυττάρων</li></ul>
+          <details class="eq-more"><summary>Περισσότερα</summary>
+            <div class="eq-text"><p>Το σύστημα μικροδερμοαπόξεσης είναι μια ασφαλής, ελεγχόμενη θεραπεία που απολεπίζει εντατικά και αποκαθιστά το δέρμα.</p>
+            <p>Προσφέρει ένα μοναδικό πρόγραμμα θεραπείας που μετρά και προσαρμόζεται στον τύπο και την κατάσταση του δέρματός σας. Η κεφαλή με διαμάντι προσφέρει εξαιρετικά ήπια αλλά πολύ αποτελεσματική απολέπιση, απομακρύνοντας ακόμη και τις βαθύτερες στιβάδες νεκρών κυττάρων.</p>
+            <p>Το Diamond Elite® ενεργοποιεί γρήγορα τα κύτταρα για αναγέννηση, αποκατάσταση και βελτίωση του δέρματος.</p></div>
+          </details>
         </div>
       </article>
-      <article class="equip reveal">
-        <div class="equip-img"><img src="../img/eq-zeolight.png" alt="Zeolight" loading="lazy"></div>
-        <div>
-          <div class="equip-num gold-text">03</div>
+      <article class="eq reveal">
+        <div class="eq-media"><span class="eq-num">03</span><img src="../img/eq-zeolight.png" alt="Zeolight" loading="lazy"></div>
+        <div class="eq-body">
           <h3>Zeolight</h3>
-          <p>Ένα πολυλειτουργικό σύστημα που συνδυάζει:</p>
-          <ul>
-            <li>αποτρίχωση (IPL SHR)</li>
-            <li>αφαίρεση μόνιμου μακιγιάζ</li>
-            <li>θεραπεία διαφόρων παθήσεων του δέρματος και φωτοαναζωογόνηση</li>
-            <li>lifting με ραδιοσυχνότητες</li>
-          </ul>
-          <p>Το φως ευρέος φάσματος διεισδύει βαθιά στο δέρμα, οπότε σε συνδυασμό με διπολικές ραδιοσυχνότητες απαιτείται λιγότερη οπτική ενέργεια. Αυτό αυξάνει την ασφάλεια και είναι ανεκτό ακόμη και από το πιο ευαίσθητο δέρμα.</p>
+          <p class="eq-tag">IPL SHR + RF · πλατφόρμα 4 σε 1</p>
+          <ul class="eq-chips"><li>αποτρίχωση (IPL SHR)</li><li>φωτοαναζωογόνηση</li><li>lifting με ραδιοσυχνότητες</li><li>αφαίρεση μόνιμου μακιγιάζ</li></ul>
+          <details class="eq-more"><summary>Περισσότερα</summary>
+            <div class="eq-text"><p>Το φως ευρέος φάσματος διεισδύει βαθιά στο δέρμα, οπότε σε συνδυασμό με διπολικές ραδιοσυχνότητες απαιτείται λιγότερη οπτική ενέργεια. Αυτό αυξάνει την ασφάλεια και είναι ανεκτό ακόμη και από το πιο ευαίσθητο δέρμα.</p></div>
+          </details>
         </div>
       </article>
-      <article class="equip reveal">
-        <div class="equip-img"><img src="../img/eq-rpower.png" alt="R Power" loading="lazy"></div>
-        <div>
-          <div class="equip-num gold-text">04</div>
+      <article class="eq reveal">
+        <div class="eq-media"><span class="eq-num">04</span><img src="../img/eq-rpower.png" alt="R Power" loading="lazy"></div>
+        <div class="eq-body">
           <h3>R Power</h3>
-          <p>Θερμικό lifting με μηχάνημα. Το διπολικό RF lifting εφαρμόζει ηλεκτρικούς παλμούς ραδιοσυχνοτήτων στο δέρμα και στον υποδόριο λιπώδη ιστό, για να αποκαταστήσει τη σφριγηλότητα και να ενεργοποιήσει τη λιπόλυση.</p>
+          <p class="eq-tag">Διπολικό RF θερμολίφτινγκ</p>
+          <ul class="eq-chips"><li>Σφριγηλότητα του δέρματος</li><li>Ενεργοποίηση της λιπόλυσης</li></ul>
+          <details class="eq-more"><summary>Περισσότερα</summary>
+            <div class="eq-text"><p>Θερμικό lifting με μηχάνημα. Το διπολικό RF lifting εφαρμόζει ηλεκτρικούς παλμούς ραδιοσυχνοτήτων στο δέρμα και στον υποδόριο λιπώδη ιστό, για να αποκαταστήσει τη σφριγηλότητα και να ενεργοποιήσει τη λιπόλυση.</p></div>
+          </details>
         </div>
       </article>
     </div>
 
-    <div class="brand reveal">
+    <div class="brand brand-v2 reveal">
       <p><a href="https://www.sonicmedical.co.uk/" target="_blank" rel="noopener">Sonic Medica Systems</a> είναι εταιρεία τεχνολογίας και παγκόσμιος ηγέτης στον εξοπλισμό κοσμετολογίας, καθώς και κέντρο εκπαίδευσης για επαγγελματίες υγείας και αισθητικούς σε όλο τον κόσμο.</p>
       <div class="brand-press"><img src="../img/press.jpg" alt="Το Sonic Medical Systems στον Τύπο" loading="lazy"></div>
     </div>
@@ -431,6 +442,6 @@
 
 <a class="wa-float" href="https://wa.me/+35796603865" target="_blank" rel="noopener" aria-label="Στείλτε μας στο WhatsApp"><span class="wa-label">Στείλτε μας στο WhatsApp</span><span class="wa-btn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg></span></a>
 
-<script src="../js/main.js?v=19"></script>
+<script src="../js/main.js?v=21"></script>
 </body>
 </html>
