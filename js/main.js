@@ -16,14 +16,14 @@ if (lb) {
   const lbImg = lb.querySelector('img');
   let idx = 0;
   const show = i => { idx = (i + items.length) % items.length; lbImg.src = items[idx].dataset.src; };
-  items.forEach((b, i) => b.addEventListener('click', () => { show(i); lb.classList.add('open'); }));
-  lb.querySelector('.lb-close').onclick = () => lb.classList.remove('open');
+  items.forEach((b, i) => b.addEventListener('click', () => { show(i); (lb.classList.add('open'), document.body.style.overflow='hidden'); }));
+  lb.querySelector('.lb-close').onclick = () => (lb.classList.remove('open'), document.body.style.overflow='');
   lb.querySelector('.lb-prev').onclick = () => show(idx - 1);
   lb.querySelector('.lb-next').onclick = () => show(idx + 1);
-  lb.addEventListener('click', e => { if (e.target === lb) lb.classList.remove('open'); });
+  lb.addEventListener('click', e => { if (e.target === lb) (lb.classList.remove('open'), document.body.style.overflow=''); });
   document.addEventListener('keydown', e => {
     if (!lb.classList.contains('open')) return;
-    if (e.key === 'Escape') lb.classList.remove('open');
+    if (e.key === 'Escape') (lb.classList.remove('open'), document.body.style.overflow='');
     if (e.key === 'ArrowLeft') show(idx - 1);
     if (e.key === 'ArrowRight') show(idx + 1);
   });
