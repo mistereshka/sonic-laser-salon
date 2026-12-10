@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=GFS+Didot&family=Belleza&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/style.css?v=23">
+<link rel="stylesheet" href="../css/style.css?v=25">
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 </head>
 <body>
@@ -23,7 +23,6 @@
     <nav class="nav">
       <a href="#services">Υπηρεσίες</a>
       <a href="#contacts">Επικοινωνία</a>
-      <a href="#promo">Προσφορές</a>
     </nav>
     <div class="langs"><a href="../index.html">RU</a><a href="../en/index.html">EN</a><a href="index.html" class="active">GR</a></div>
     <button class="burger" aria-label="Μενού"><span></span></button>
@@ -31,11 +30,11 @@
 </header>
 
 <!-- ============ HERO ============ -->
-<section class="hero">
+<section class="hero hero--video">
   <div class="hero-video" aria-hidden="true">
-    <video autoplay muted loop playsinline preload="auto" poster="../img/hero-bg.jpg">
-      <source src="../img/hero-bg.webm" type="video/webm">
-      <source src="../img/hero-bg.mp4" type="video/mp4">
+    <video autoplay muted loop playsinline preload="auto" poster="../img/hero-proc.jpg">
+      <source src="../img/hero-proc.webm" type="video/webm">
+      <source src="../img/hero-proc.mp4" type="video/mp4">
     </video>
   </div>
   <div class="wrap">
@@ -58,9 +57,6 @@
       <div class="hero-actions">
         <a class="btn btn-gold" href="https://wa.me/35796603865" target="_blank" rel="noopener">Δωρεάν συμβουλευτική</a>
       </div>
-    </div>
-    <div class="hero-photo">
-      <img src="../img/hero.webp" alt="SLS Beauty Club" width="940" height="1123">
     </div>
     <div class="vticker" aria-hidden="true">
       <div class="vticker-track">
@@ -86,8 +82,7 @@
     </div>
     <div class="svc-grid">
       <a class="scard reveal" href="massage.html">
-        <img src="../img/srv-massage-p.jpg" alt="Μασάζ" loading="lazy">
-        <span class="svc-num">01</span>
+        <img src="../img/srv-massage-c.jpg" alt="Μασάζ" loading="lazy">
         <div class="svc-info">
           <span class="svc-title gold-text">Μασάζ</span>
           <span class="svc-tag">Συλλογή 8 πρωτότυπων μασάζ</span>
@@ -97,7 +92,6 @@
       </a>
       <a class="scard reveal" href="body.html">
         <img src="../img/srv-body-p.jpg" alt="Σώμα" loading="lazy">
-        <span class="svc-num">02</span>
         <div class="svc-info">
           <span class="svc-title gold-text">Σώμα</span>
           <span class="svc-tag">RF lifting — εναλλακτική στην πλαστική χειρουργική</span>
@@ -107,7 +101,6 @@
       </a>
       <a class="scard reveal" href="face.html">
         <img src="../img/srv-face-p.jpg" alt="Πρόσωπο" loading="lazy">
-        <span class="svc-num">03</span>
         <div class="svc-info">
           <span class="svc-title gold-text">Πρόσωπο</span>
           <span class="svc-tag">Ανανέωση με μηχανήματα, χωρίς ενέσεις</span>
@@ -117,7 +110,6 @@
       </a>
       <a class="scard reveal" href="laser.html">
         <img src="../img/srv-laser-p.jpg" alt="Λέιζερ" loading="lazy">
-        <span class="svc-num">04</span>
         <div class="svc-info">
           <span class="svc-title gold-text">Λέιζερ</span>
           <span class="svc-tag">Η πιο αποτελεσματική και ελεγχόμενη τεχνολογία</span>
@@ -150,8 +142,38 @@
   </div>
 </section>
 
+<!-- ============ REVIEWS ============ -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">Μας εμπιστεύονται</span>
+      <h2 class="gold-text">Κριτικές</h2>
+    </div>
+    <div class="reviews">
+      <article class="review reveal">
+        <div class="review-text" lang="ru"><p>Хочу от всей души порекомендовать этот салон! ❤️</p><p>Отдельная любовь — мастер Наталья. У неё по-настоящему волшебные руки! И массаж лица, и массаж тела — это не всегда про удовольствие в процессе, иногда приходится и потерпеть 😄 Но результат того стоит!</p><p>После её процедур из кабинета не выходишь, а буквально летишь на крыльях, которые у тебя только что выросли! Невероятное ощущение лёгкости, обновления и прилива энергии.</p><p>В салоне также прекрасное современное оборудование для самых разных косметологических процедур.</p><p>Но для меня главная ценность — это Наталья, её профессионализм, золотые руки и результат, ради которого хочется возвращаться снова и снова.</p><p>Рекомендую от всей души! ❤️</p></div>
+        <div class="review-author"><span class="review-avatar" aria-hidden="true">A</span><div><b>Anna B.</b><div class="stars">★★★★★</div><div class="review-src">Google · Νοέμβριος 2026</div></div></div>
+      </article>
+      <article class="review reveal">
+        <div class="review-text" lang="ru"><p>Уютный, красивый салон)) атмосфера заботы и расслабления! Это все заслуга хозяйки, Наталья потрясающий человек и непревзойденный специалист! Она спасла мою спину массажем! Омоложение лица и тела -это вообще ее главный талант!</p><p>Много лет приходила к Наташе, поддержать молодость, красоту, здоровье и поговорить по душам! Удивительно щедрая, добрая, отзывчивая и умная женщина! Благодарю за все. Удачи салону! Отличных клиентов и процветания!!!</p></div>
+        <div class="review-author"><span class="review-avatar" aria-hidden="true">Y</span><div><b>Yulia A.</b><div class="stars">★★★★★</div><div class="review-src">Google · Νοέμβριος 2026</div></div></div>
+      </article>
+      <article class="review reveal">
+        <div class="review-text" lang="ru"><p>Салон достойный я вам так скажу девочки , очень уютный, комфортно себя ощущать в нем , процедура у меня была радиолифтинг рекомендую реально помогает. Хозяйка салона Наталья она же и проводила мне все процедуры очень приятная и эффектная женщина , делает все процедуры очень грамотно и профессионально . Респект салону 👌</p></div>
+        <div class="review-author"><span class="review-avatar" aria-hidden="true">E</span><div><b>Elena J.</b><div class="stars">★★★★★</div><div class="review-src">Google · Νοέμβριος 2026</div></div></div>
+      </article>
+      <article class="review review-summary reveal">
+        <div class="rs-score gold-text">5,0</div>
+        <div class="stars rs-stars">★★★★★</div>
+        <p class="rs-text">25 κριτικές στους Χάρτες Google</p>
+        <a class="btn btn-line" href="https://maps.google.com/?cid=1817090358985769770" target="_blank" rel="noopener">Διαβάστε όλες τις κριτικές</a>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- ============ SPECIALIST ============ -->
-<section id="specialist">
+<section id="specialist" class="alt">
   <div class="wrap">
     <div class="spec">
       <div class="spec-photo reveal"><img src="../img/natalia-sls.jpg" alt="Natalia Burkova" loading="lazy"></div>
@@ -173,55 +195,6 @@
           </a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PROMO ============ -->
-<section id="promo" class="alt">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="kicker">Ειδικές προσφορές</span>
-      <h2 class="gold-text">Προσφορές &amp; εκπτώσεις</h2>
-    </div>
-    <div class="promos">
-      <article class="promo reveal">
-        <div class="promo-bg"><img src="../img/promo1.jpg" alt="" loading="lazy"></div>
-        <div class="promo-badge gold-text">−15%</div>
-        <div class="promo-body">
-          <h3>15% έκπτωση σε όλες τις υπηρεσίες στα γενέθλιά σας</h3>
-          <p>Τα γενέθλια είναι η τέλεια αφορμή να κάνετε δώρο στον εαυτό σας την αγαπημένη σας θεραπεία. Η έκπτωση ισχύει 3 ημέρες πριν και 3 ημέρες μετά τα γενέθλιά σας.</p>
-        </div>
-        <div class="promo-band">Δώρο γενεθλίων</div>
-      </article>
-      <article class="promo reveal">
-        <div class="promo-bg"><img src="../img/promo2.jpg" alt="" loading="lazy"></div>
-        <div class="promo-badge gold-text">−20%</div>
-        <div class="promo-body">
-          <h3>Αποτρίχωση με λέιζερ σε όλο το σώμα με έκπτωση 20%*</h3>
-          <p>Μόνο με 100 ευρώ αποκτάτε τέλεια λείο σώμα. Η θεραπεία είναι απολύτως ασφαλής και εντελώς ανώδυνη, και το αποτέλεσμα θα σας χαροποιεί για πολύ καιρό, γιατί είναι IPL.</p>
-          <small>*Με την αγορά πακέτου 4 θεραπειών</small>
-        </div>
-        <div class="promo-band">IPL · Laser</div>
-      </article>
-      <article class="promo reveal">
-        <div class="promo-bg"><img src="../img/promo3.jpg" alt="" loading="lazy"></div>
-        <div class="promo-badge gold-text">−20%</div>
-        <div class="promo-body">
-          <h3>RF lifting προσώπου &amp; γλυπτικό μασάζ με έκπτωση 20%*</h3>
-          <small>*Με την αγορά πακέτου 4 θεραπειών</small>
-        </div>
-        <div class="promo-band">Face · RF Lifting</div>
-      </article>
-      <article class="promo reveal">
-        <div class="promo-bg"><img src="../img/promo4.jpg" alt="" loading="lazy"></div>
-        <div class="promo-badge gold-text">−20%</div>
-        <div class="promo-body">
-          <h3>RF lifting κοιλιάς (μείωση λίπους και σύσφιξη δέρματος) με έκπτωση 20%*</h3>
-          <small>*Με την αγορά πακέτου 4 θεραπειών</small>
-        </div>
-        <div class="promo-band">Body · RF Lifting</div>
-      </article>
     </div>
   </div>
 </section>
@@ -292,38 +265,8 @@
   </div>
 </section>
 
-<!-- ============ REVIEWS ============ -->
-<section id="reviews" class="alt">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="kicker">Μας εμπιστεύονται</span>
-      <h2 class="gold-text">Κριτικές</h2>
-    </div>
-    <div class="reviews">
-      <article class="review reveal">
-        <div class="review-text" lang="ru"><p>Хочу от всей души порекомендовать этот салон! ❤️</p><p>Отдельная любовь — мастер Наталья. У неё по-настоящему волшебные руки! И массаж лица, и массаж тела — это не всегда про удовольствие в процессе, иногда приходится и потерпеть 😄 Но результат того стоит!</p><p>После её процедур из кабинета не выходишь, а буквально летишь на крыльях, которые у тебя только что выросли! Невероятное ощущение лёгкости, обновления и прилива энергии.</p><p>В салоне также прекрасное современное оборудование для самых разных косметологических процедур.</p><p>Но для меня главная ценность — это Наталья, её профессионализм, золотые руки и результат, ради которого хочется возвращаться снова и снова.</p><p>Рекомендую от всей души! ❤️</p></div>
-        <div class="review-author"><span class="review-avatar" aria-hidden="true">A</span><div><b>Anna B.</b><div class="stars">★★★★★</div><div class="review-src">Google · Νοέμβριος 2026</div></div></div>
-      </article>
-      <article class="review reveal">
-        <div class="review-text" lang="ru"><p>Уютный, красивый салон)) атмосфера заботы и расслабления! Это все заслуга хозяйки, Наталья потрясающий человек и непревзойденный специалист! Она спасла мою спину массажем! Омоложение лица и тела -это вообще ее главный талант!</p><p>Много лет приходила к Наташе, поддержать молодость, красоту, здоровье и поговорить по душам! Удивительно щедрая, добрая, отзывчивая и умная женщина! Благодарю за все. Удачи салону! Отличных клиентов и процветания!!!</p></div>
-        <div class="review-author"><span class="review-avatar" aria-hidden="true">Y</span><div><b>Yulia A.</b><div class="stars">★★★★★</div><div class="review-src">Google · Νοέμβριος 2026</div></div></div>
-      </article>
-      <article class="review reveal">
-        <div class="review-text" lang="ru"><p>Салон достойный я вам так скажу девочки , очень уютный, комфортно себя ощущать в нем , процедура у меня была радиолифтинг рекомендую реально помогает. Хозяйка салона Наталья она же и проводила мне все процедуры очень приятная и эффектная женщина , делает все процедуры очень грамотно и профессионально . Респект салону 👌</p></div>
-        <div class="review-author"><span class="review-avatar" aria-hidden="true">E</span><div><b>Elena J.</b><div class="stars">★★★★★</div><div class="review-src">Google · Νοέμβριος 2026</div></div></div>
-      </article>
-      <article class="review review-summary reveal">
-        <div class="rs-score gold-text">5,0</div>
-        <div class="stars rs-stars">★★★★★</div>
-        <p class="rs-text">25 κριτικές στους Χάρτες Google</p>
-        <a class="btn btn-line" href="https://maps.google.com/?cid=1817090358985769770" target="_blank" rel="noopener">Διαβάστε όλες τις κριτικές</a>
-      </article>
-    </div>
-  </div>
-</section>
-
 <!-- ============ EQUIPMENT ============ -->
-<section id="equipment">
+<section id="equipment" class="alt">
   <div class="wrap">
     <div class="section-head reveal">
       <span class="kicker">Sonic Medical Systems</span>
@@ -384,7 +327,7 @@
 </section>
 
 <!-- ============ CONTACTS ============ -->
-<section id="contacts" class="alt">
+<section id="contacts">
   <div class="wrap">
     <div class="section-head reveal">
       <span class="kicker">Επικοινωνήστε μαζί μας</span>
@@ -434,6 +377,6 @@
 
 <a class="wa-float" href="https://wa.me/35796603865" target="_blank" rel="noopener" aria-label="Στείλτε μας στο WhatsApp"><span class="wa-label">Στείλτε μας στο WhatsApp</span><span class="wa-btn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg></span></a>
 
-<script src="../js/main.js?v=23"></script>
+<script src="../js/main.js?v=25"></script>
 </body>
 </html>
