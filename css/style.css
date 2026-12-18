@@ -711,3 +711,68 @@ html[lang="el"] .hero-sub .hero-tag{font-style:normal}
  filter:drop-shadow(0 4px 18px rgba(0,0,0,.65));pointer-events:none}
 @media (max-width:860px){.hero-logo{top:96px;width:88vw}}
 .hero--video .hero-text{align-self:end;max-width:none;text-align:center}.hero--video .hero-actions{display:flex;justify-content:center}@media (min-width:861px){.hero--video .hero-text{padding-left:56px}}
+
+/* ===== Мелочи по отчёту QA (телефоны) ===== */
+/* бургер превращается в крестик */
+.header.menu-open .burger span{background:transparent}
+.header.menu-open .burger span::before{top:0;transform:rotate(45deg)}
+.header.menu-open .burger span::after{top:0;transform:rotate(-45deg)}
+/* лицо клиентки на карточке массажа выше надписи */
+.scard img[src$="srv-massage-d.jpg"]{object-position:50% 0%;filter:brightness(1)}
+@media (max-width:860px){
+ footer{padding-bottom:112px}
+}
+@media (max-width:560px){
+ .spec-photo::before{inset:-10px 10px 10px -8px}
+}
+@media (max-width:400px){
+ .svc-tabs{gap:6px;padding:16px 10px}
+ .svc-tabs a{padding:8px 11px;letter-spacing:.1em;font-size:10.5px}
+}
+
+/* ===== Прайс-лист на главной ===== */
+.pl-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;align-items:stretch}
+.pl-card{padding:30px 30px 26px;background:linear-gradient(160deg,#1a1712,#121110 70%);border:1px solid var(--line-strong);border-radius:12px}
+.pl-wide{grid-column:1/-1}
+.pl-head{display:flex;align-items:baseline;gap:16px}
+.pl-num{font-family:var(--serif);font-size:34px;line-height:1;min-width:44px}
+.pl-head h3{flex:1;font-family:var(--serif);font-weight:400;font-size:23px;line-height:1.25;color:var(--text)}
+.pl-desc{margin:12px 0 0 60px;color:var(--muted);font-size:14.5px;line-height:1.6}
+.pl-rows{list-style:none;margin:16px 0 0 60px;padding:0}
+.pl-rows li{display:flex;align-items:baseline;gap:14px;padding:11px 0;border-top:1px solid var(--line);break-inside:avoid}
+.pl-rows li.pl-cont{border-top:0;padding-top:0}
+.pl-name{flex:1;color:var(--text);font-size:15px;line-height:1.45}
+.pl-name small{display:block;margin-top:3px;color:var(--muted);font-size:13px}
+.pl-time{color:var(--gold-light);font-size:13px;white-space:nowrap}
+.pl-price{font-family:var(--serif);font-size:22px;line-height:1;white-space:nowrap;min-width:62px;text-align:right;font-variant-numeric:lining-nums}
+.pl-solo{font-size:28px}
+.pl-note{margin:12px 0 0 60px;color:var(--muted);font-size:13px;line-height:1.6;font-style:italic}
+.pl-wide .pl-rows{columns:2;column-gap:56px}
+.pl-cta{text-align:center;margin-top:42px}
+@media (max-width:860px){.pl-grid{grid-template-columns:1fr}.pl-wide .pl-rows{columns:1}}
+@media (max-width:560px){
+ .pl-card{padding:22px 18px 20px}
+ .pl-num{font-size:28px;min-width:34px}
+ .pl-head{gap:12px}
+ .pl-head h3{font-size:20px}
+ .pl-desc,.pl-rows,.pl-note{margin-left:0}
+ .pl-solo{font-size:24px}
+ .pl-price{font-size:20px;min-width:52px}
+}
+
+/* ===== Раунд правок после QA №2 ===== */
+/* прайс: две плотные колонки без пустот, массажи на всю ширину */
+.pl-grid{display:block}
+.pl-cols{columns:2;column-gap:22px}
+.pl-cols .pl-card{break-inside:avoid;margin:0 0 22px;display:block}
+.pl-wide{margin-top:22px}
+@media (max-width:860px){.pl-cols{columns:1}}
+/* бегущая строка на телефоне не нужна: кнопка уже есть, а WhatsApp её перекрывал */
+@media (max-width:860px){.hero--video .vticker{display:none}.hero.hero--video{padding-bottom:40px}}
+/* меню на телефоне: непрозрачный фон, крупнее кнопка */
+.burger{width:44px;height:44px}
+.burger span{left:10px;right:10px}
+@media (max-width:860px){.header.menu-open .nav,.header.menu-open .langs{background:#0a0a0a}}
+/* вкладки услуг: выше для пальца и по центру */
+.svc-tabs a{display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:400px){.svc-tabs{justify-content:safe center}}

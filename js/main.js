@@ -1,7 +1,20 @@
 // Mobile menu
 const header = document.querySelector('.header');
-document.querySelector('.burger')?.addEventListener('click', () => header.classList.toggle('menu-open'));
-document.querySelectorAll('.nav a').forEach(a => a.addEventListener('click', () => header.classList.remove('menu-open')));
+const burger = document.querySelector('.burger');
+const setMenu = open => { header.classList.toggle('menu-open', open); burger?.setAttribute('aria-expanded', open ? 'true' : 'false'); };
+burger?.setAttribute('aria-expanded', 'false');
+burger?.addEventListener('click', () => setMenu(!header.classList.contains('menu-open')));
+document.querySelectorAll('.nav a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+document.addEventListener('click', e => { if (header.classList.contains('menu-open') && !header.contains(e.target)) setMenu(false); });
+
+// Jump straight to #anchor when arriving from another page (no long smooth scroll)
+if (location.hash.length > 1) {
+  const t = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (t) { const de = document.documentElement; de.style.scrollBehavior = 'auto';
+    const go = () => { t.scrollIntoView({ behavior: 'instant', block: 'start' }); setTimeout(() => { de.style.scrollBehavior = ''; }, 100); };
+    if (document.readyState === 'complete') go(); else addEventListener('load', go); }
+}
 
 // Reveal on scroll
 const io = new IntersectionObserver(entries => {
