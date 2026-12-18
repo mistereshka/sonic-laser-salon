@@ -776,3 +776,7 @@ html[lang="el"] .hero-sub .hero-tag{font-style:normal}
 /* вкладки услуг: выше для пальца и по центру */
 .svc-tabs a{display:inline-flex;align-items:center;min-height:44px}
 @media (max-width:400px){.svc-tabs{justify-content:safe center}}
+
+/* контакты: после удаления Facebook осталось 3 карточки */
+.contacts{grid-template-columns:repeat(3,1fr)}
+@media (max-width:1100px){.contacts{grid-template-columns:repeat(2,1fr)}.contacts .contact:last-child:nth-child(odd){grid-column:1/-1}}
